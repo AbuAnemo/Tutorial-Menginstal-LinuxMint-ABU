@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cara Menginstal - Linux Mint</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+    }
+
+    header {
+      background-color: #2d2d2d;
+      color: #9acd32;
+      padding: 20px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 1300px;
+      margin: 20px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    main img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+      margin: 20px 0;
+      border-radius: 8px;
+    }
+
+
+    h2 {
+      color: #2d2d2d;
+      margin-top: 30px;
+    }
+
+    p {
+      color: #333;
+      line-height: 1.6;
+    }
+
+    ul {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+
+    .footer {
+      background-color: #2d2d2d;
+      color: #ccc;
+      text-align: center;
+      padding: 10px;
+      font-size: 14px;
+      height: 60px;
+      flex-shrink: 0;
+    }
+
+    .footer-container {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .footer-links {
+      margin-bottom: 5px;
+    }
+
+    .footer-links a {
+      color: #9acd32;
+      text-decoration: none;
+      margin: 0 10px;
+      transition: color 0.3s;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .footer p {
+      color: #aaa;
+      margin-top: 5px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Cara Menginstal Linux Mint</h1>
+</header>
+
+<main>
+  <h2>Live Session</h2>
+  <p>Saat Anda melakukan booting komputer dari USB (atau DVD), Linux Mint akan memulai sesi langsung. Anda akan otomatis masuk sebagai pengguna bernama mint, dan akan ditampilkan desktop dengan ikon penginstal di atasnya.</p>
+  <ul>
+    <img src="image/cinnamon.png" alt="">
+  </ul>
+    <p>Sesi Langsung mirip dengan sesi normal (yaitu Linux Mint setelah diinstal secara permanen di komputer), namun memiliki beberapa perbedaan berikut:</p>
+  <ul>
+    <li>Sesi Langsung berjalan lebih lambat karena dijalankan dari USB, bukan dari SSD atau HDD.</li>
+    <li>Perubahan yang Anda buat tidak bersifat permanen. Perubahan tersebut tidak disimpan ke USB dan tidak memengaruhi sistem yang akan diinstal.</li>
+    <li>Beberapa aplikasi mungkin berfungsi berbeda atau tidak berfungsi sama sekali selama sesi langsung (seperti Timeshift, Flatpak, Update Manager, Welcome Screen, dan lainnya).</li>
+  </ul>
+
+  <h2>Menginstal Linux Mint di Komputer</h2>
+  <p>Menginstal Linux Mint secara permanen di komputer Anda:</p>
+  <ul> 
+    <li>Klik dua kali "Install Linux Mint".</li>
+    <li>Pilih bahasa yang ingin Anda gunakan.</li>
+    <img src="image/installer-language.png" alt="">
+    <li>Hubungkan ke Internet.</li>
+    <img src="image/installer-internet.png" alt="">
+    <li>Jika Anda terhubung ke Internet, centang kotak untuk menginstal codec multimedia.</li>
+    <img src="image/installer-codecs.png" alt="">
+    <li>Pilih jenis instalasi.</li>
+    <img src="image/installer-install.png" alt="">
+    <p>Jika Linux Mint akan menjadi satu-satunya sistem operasi yang Anda jalankan di komputer ini dan semua data di hard disk dapat dihapus, pilih "Hapus disk dan instal Linux Mint".</p>
+    <p>Jika terdapat sistem operasi lain di komputer Anda, penginstal akan menampilkan opsi untuk install Linux Mint alongside. Jika Anda memilih opsi ini, penginstal akan secara otomatis mengubah ukuran partisi sistem operasi yang sudah ada, menyediakan ruang, dan menginstal Linux Mint di sampingnya. Menu boot akan disiapkan agar Anda dapat memilih sistem operasi yang ingin dijalankan setiap kali komputer dinyalakan.</p>
+    <li>Jika Anda terhubung ke Internet, centang kotak untuk menginstal codec multimedia.</li>
+    <img src="image/installer-internet.png" alt="">
+    <li>Pilih zona waktu Anda</li>
+    <img src="image/installer-timezone.png" alt="">
+    <li>Pilih tata letak keyboard Anda</li>
+    <img src="image/installer-keyboard.png" alt="">
+    <li>Masukkan detail pengguna Anda</li>
+    <img src="image/installer-user.png" alt="">
+    <p>Nama Anda bisa berupa nama asli, tetapi tidak harus. Nama ini hanya digunakan secara lokal, seperti pada layar login dan screensaver.</p>
+    <p>Nama pengguna adalah nama yang Anda gunakan untuk masuk ke sistem, sedangkan nama host adalah nama komputer Anda dalam jaringan.</p>
+    <p>Untuk mencegah bug, gunakan hanya huruf kecil tanpa tanda baca atau aksen.</p>
+    <p>Untuk melindungi data pribadi Anda dari serangan lokal (misalnya orang di sekitar Anda, atau jika komputer Anda dicuri), centang opsi "Encrypt my home folder".</p>
+    <li>Nikmati tayangan slide saat Linux Mint diinstal di komputer Anda.</li>
+    <img src="image/installer-slideshow.png" alt="">
+    <li>Setelah instalasi selesai, klik "Restart Now".</li>
+    <img src="image/installer-finished.png" alt="">
+    <p>Komputer akan mulai dimatikan dan meminta Anda untuk melepas USB. Setelah dinyalakan kembali, komputer Anda akan menampilkan menu boot atau langsung menjalankan sistem operasi Linux Mint yang baru saja diinstal.</p>
+  </ul>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-container">
+      <div class="footer-links">
+        <a href="index.html">Beranda</a>
+        <a href="#">Unduh</a>
+        <a href="#">Dokumentasi</a>
+        <a href="#">Komunitas</a>
+        <a href="#">Donasi</a>
+      </div>
+      <p>© 2025 Linux Mint | Achmad Bachrul Ulum</p>
+    </div>
+  </footer>
+
+</body>
+</html>

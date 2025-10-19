@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panduan USB Bootable - Linux Mint</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+    }
+
+    header {
+      background-color: #2d2d2d;
+      color: #9acd32;
+      padding: 20px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    main img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 20px 0;
+        border-radius: 8px;
+    }
+
+    h2 {
+      color: #2d2d2d;
+      margin-top: 30px;
+    }
+
+    p {
+      color: #333;
+      line-height: 1.6;
+    }
+
+    ul {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+
+    .footer {
+      background-color: #2d2d2d;
+      color: #ccc;
+      text-align: center;
+      padding: 10px;
+      font-size: 14px;
+      height: 60px;
+      flex-shrink: 0;
+    }
+
+    .footer-container {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .footer-links {
+      margin-bottom: 5px;
+    }
+
+    .footer-links a {
+      color: #9acd32;
+      text-decoration: none;
+      margin: 0 10px;
+      transition: color 0.3s;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .footer p {
+      color: #aaa;
+      margin-top: 5px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Panduan Membuat USB Bootable</h1>
+</header>
+
+<main>
+  <h2>🖥️ Di Linux Mint</h2>
+  <p>Untuk membuat USB bootable menggunakan Linux Mint:</p>
+  <ul>
+    <li>Unduh file ISO Linux Mint dari situs resmi.</li>
+    <li>Klik kanan pada file ISO dan pilih "Create USB Bootable", atau buka Menu ‣ Aksesoris ‣ USB Image Writer.</li>
+    <img src="image/boot-1.png" alt="">
+    <li>Pilih perangkat USB Anda, lalu klik tombol "Write".</li>
+  </ul>
+
+  <h2>🖥️ Di Windows, Mac OS, atau distribusi Linux lainnya</h2>
+  <p>Unduh Balena Etcher, instal, lalu jalankan aplikasinya.</p>
+  <ul>
+    <img src="image/etcher.png" alt="">
+    <li>Klik "Select Image", lalu pilih file ISO Anda.</li>
+    <li>Klik "Select Drive", lalu pilih USB Anda.</li>
+    <li>Klik "Flash".</li>
+  </ul>
+
+  <p><em>Pastikan USB memiliki kapasitas minimal 4 GB dan tidak ada data penting di dalamnya karena akan diformat.</em></p>
+</main>
+
+<footer class="footer">
+    <div class="footer-container">
+      <div class="footer-links">
+        <a href="index.html">Beranda</a>
+        <a href="#">Unduh</a>
+        <a href="#">Dokumentasi</a>
+        <a href="#">Komunitas</a>
+        <a href="#">Donasi</a>
+      </div>
+      <p>© 2025 Linux Mint | Achmad Bachrul Ulum</p>
+    </div>
+  </footer>
+
+</body>
+</html>

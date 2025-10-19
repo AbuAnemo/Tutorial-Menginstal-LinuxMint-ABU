@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Booting - Linux Mint</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+    }
+
+    header {
+      background-color: #2d2d2d;
+      color: #9acd32;
+      padding: 20px;
+      text-align: center;
+    }
+
+    main {
+      max-width: 1300px;
+      margin: 20px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    main img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        margin: 20px 0;
+        border-radius: 8px;
+    }
+
+
+    h2 {
+      color: #2d2d2d;
+      margin-top: 30px;
+    }
+
+    p {
+      color: #333;
+      line-height: 1.6;
+    }
+
+    ul {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+
+    .footer {
+      background-color: #2d2d2d;
+      color: #ccc;
+      text-align: center;
+      padding: 10px;
+      font-size: 14px;
+      height: 60px;
+      flex-shrink: 0;
+    }
+
+    .footer-container {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .footer-links {
+      margin-bottom: 5px;
+    }
+
+    .footer-links a {
+      color: #9acd32;
+      text-decoration: none;
+      margin: 0 10px;
+      transition: color 0.3s;
+    }
+
+    .footer-links a:hover {
+      color: white;
+    }
+
+    .footer p {
+      color: #aaa;
+      margin-top: 5px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Boot Linux Mint</h1>
+</header>
+
+<main>
+  <h2>🖥️ Booting Ke Linux Mint</h2>
+  <p>Setelah Linux Mint berhasil disalin ke USB, nyalakan komputer dan boot dari perangkat tersebut.</p>
+  <ul>
+    <li>Masukkan USB ke komputer Anda.</li>
+    <li>Restart komputer.</li>
+    <li>Sebelum sistem operasi Anda (Windows, Mac, atau Linux) mulai berjalan, Anda akan melihat layar pemuatan BIOS. Perhatikan petunjuk di layar atau lihat dokumentasi komputer Anda untuk mengetahui tombol yang harus ditekan agar komputer melakukan booting dari USB.</li>
+    <li>File ISO Linux Mint dapat dijalankan dalam mode EFI maupun BIOS. Dalam mode EFI, akan muncul menu GRUB. Dalam mode BIOS, akan muncul menu ISOLINUX.</li>
+    <img src="image/isolinux.png" alt="">
+    <img src="image/grub-efi.png" alt="">
+    <li>Dari salah satu menu tersebut, tekan Enter untuk memulai Linux Mint dari USB Anda.</li>
+  </ul>
+</main>
+
+<footer class="footer">
+    <div class="footer-container">
+      <div class="footer-links">
+        <a href="index.html">Beranda</a>
+        <a href="#">Unduh</a>
+        <a href="#">Dokumentasi</a>
+        <a href="#">Komunitas</a>
+        <a href="#">Donasi</a>
+      </div>
+      <p>© 2025 Linux Mint | Achmad Bachrul Ulum</p>
+    </div>
+  </footer>
+
+</body>
+</html>
